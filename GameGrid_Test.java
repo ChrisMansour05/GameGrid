@@ -1,0 +1,12 @@
+//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
+// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
+public class GameGrid_Test {
+    public static void main(String[] args) {
+    GameGrid gameGrid = new GameGrid();
+        gameGrid.runRandNumTest();
+        gameGrid.runGameGrid();
+
+
+
+    }
+}
